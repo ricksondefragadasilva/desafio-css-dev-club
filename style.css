@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Mukta" sans-serif;
+}
+
+
+.logo-mario {
+    width: 350px;
+}
+
+button {
+    background-color: #C51111;
+    color: white;
+    width: 200px;
+    height: 50px;
+    border-radius: 3px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.Sobre-nos {
+    width: 50%;
+}
+
+.logo-luid-mario {
+    height: 500px;
+}
+
+body {
+    height: 100vh;
+}
+
+.caixa-principal {
+    display: flex;
+    align-items: center;
+    padding: 100px;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.caixa-video {
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+video {
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.mascara-video {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+
+.cabecalho img {
+    width: 70px;
+}
+
+.cabecalho a {
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+.cabecalho a:hover {
+    color: #CC1111;
+    transition: 0.5s ease-in-out;
+
+}
+
+.link-whatsapp img {
+    width: 60px;
+}
+
+.caixa-link-whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 12px;
+    cursor: pointer;
+}
+
+form {
+    background-color: white;
+    position: fixed;
+    top: 30%;
+    left: -340px;
+
+    /* left: 50%;
+transform: translateX(-50%); */
+
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 3px;
+    width: 350px;
+    z-index: 1;
+    transition: 0.5s left ease-in-out;
+}
+
+form input {
+
+    height: 40px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+}
+
+form textarea {
+
+    height: 100px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+}
+
+.mascara-formulario {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    visibility: hidden;
+    transition: 0.5s visibility ease-in-out;
+}
